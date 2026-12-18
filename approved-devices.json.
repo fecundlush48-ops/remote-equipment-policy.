@@ -1,0 +1,5 @@
+{
+  "laptops": ["Dell Latitude 7450", "MacBook Pro 14 M3"]
+  "monitors": ["Dell UltraSharp 27", "LG 27UN850"],
+  "refreshCycleYears": 3,
+  "newHireStipendUSD": 1000
